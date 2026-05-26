@@ -1,27 +1,40 @@
 import pygame
+from sys import exit
 
 # pygame setup
 
 pygame.init()
 screen = pygame.display.set_mode((800, 800))
 clock = pygame.time.Clock()
-running = True
+pygame.display.set_caption('Chess')
 
-while running:
-    # poll for events
+board_surface = pygame.image.load('graphics/gameboard.jpg')
+board_surface = pygame.transform.scale(board_surface, (600,600))
+# running = True
+
+
+# while true:
+while True:
     # pygame.QUIT event means the user clicked X to close your window
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
-            running = False
+            # running = False
+            pygame.quit()
+            exit()
 
-    # fill the screen with a color to wipe away anything from last frame
-    screen.fill("black")
+    screen.fill('white')
+    screen.blit(board_surface,(100,100)) # block image transfer (surface, pos)
 
     # RENDER YOUR GAME HERE
 
-    # flip() the display to put your work on screen
-    pygame.display.flip()
+    # draw all of out element 
+    # update everything
+    pygame.display.update()
 
-    clock.tick(60)  # limits FPS to 60
+    # flip() the display to put your work on screen
+    # pygame.display.flip()
+
+    clock.tick(60)  # limits FPS to 60, no need for minimum fps, 2d game, modern pc
+
 
 pygame.quit()

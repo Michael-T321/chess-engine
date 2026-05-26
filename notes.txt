@@ -1,0 +1,15 @@
+Surface
+    - Display surface:
+        - The game window. Anyhthing displayed goes here
+        - Must be unique
+        - Is always visible
+    - (regular) surface:
+        - Essentially a single image (something imported, rendered text or a 
+        plain color)
+        - Needs to be put on a display surface to be visible
+        - Flexible amoun 
+        - only displayed when connected to the display surface
+        - Example: for a poster, the actual trifold poster board would be the 
+        display surface, but without any information on it, there is no use. 
+        The writting, picture, posted notes, etc., or anyhting you put on the 
+        poster board is the (regular) surface.
