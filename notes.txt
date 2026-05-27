@@ -13,3 +13,16 @@ Surface
         display surface, but without any information on it, there is no use. 
         The writting, picture, posted notes, etc., or anyhting you put on the 
         poster board is the (regular) surface.
+
+Font
+    - example: test_font = pygame.font.Font('font/AlteHaasGroteskBold.ttf', 50) 
+    # two arguments: font type and size, default is None and 0, which means default font and size 20
+
+Rectangles
+    - Precise positioning of surfaces
+        - Usually with surfaces you place based on the top left but rectangles lets you choose a point of the surface
+        - There are a couple of positions you can choose, 
+            - either tuple (x,y) - center, topleft, midtop, or top right
+            - or individual values - top, right, bottom, left
+    - Basic collision
+
